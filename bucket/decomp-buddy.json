@@ -1,12 +1,12 @@
 {
-    "version": "0.37.1",
+    "version": "0.37.2",
     "description": "Finds, installs and updates fan-made PC ports of classic games, using your own game files.",
     "homepage": "https://decompbuddy.com/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TanookiStudios/decomp-buddy/releases/download/v0.37.1/Decomp.Buddy.0.37.1.Portable.exe#/DecompBuddy.exe",
-            "hash": "4d55f5a00232fe02b3d3fd848551bb8bc7a6ff1bca0a8fe5a90d4717f6495801"
+            "url": "https://github.com/TanookiStudios/decomp-buddy/releases/download/v0.37.2/Decomp.Buddy.0.37.2.Portable.exe#/DecompBuddy.exe",
+            "hash": "eb4ff117cc65eb6455d4a0ff2e6455e7b99ed3a6430e7ffd010df7043a8d3871"
         }
     },
     "shortcuts": [
